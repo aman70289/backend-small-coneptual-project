@@ -1,0 +1,26 @@
+{
+  "name": "notesapi",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/aman70289/backend-small-coneptual-project#readme",
+  "bugs": {
+    "url": "https://github.com/aman70289/backend-small-coneptual-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aman70289/backend-small-coneptual-project.git"
+  },
+  "license": "ISC",
+  "author": "aman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
